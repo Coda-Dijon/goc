@@ -1,0 +1,34 @@
+src/render/components.ts
+  s_86482c3b858b7c::t_93c19c9850c486 14-19
+test/layout.test.ts
+  s_86482c3b858b7c::t_93c19c9850c486 80-88
+src/render/pages/authors.ts
+  s_86482c3b858b7c::t_fecdb96188e253 5
+  s_86482c3b858b7c::t_93c19c9850c486 51
+src/content/site.ts
+  s_86482c3b858b7c::t_93c19c9850c486 12-13
+content/site.yaml
+  s_86482c3b858b7c::t_93c19c9850c486 4
+src/render/layout.ts
+  s_86482c3b858b7c::t_fecdb96188e253 4
+  s_86482c3b858b7c::t_93c19c9850c486 111
+src/render/pages/pattern.ts
+  s_86482c3b858b7c::t_93c19c9850c486 106
+  s_86482c3b858b7c::t_fecdb96188e253 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d16f2672a5c4b33971e7d24f20472795186e7e56",
+  "prompts": {},
+  "sessions": {
+    "s_86482c3b858b7c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "be11c95c-7c55-4dbb-9333-386edd0fe266",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
