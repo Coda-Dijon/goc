@@ -1,0 +1,16 @@
+.github/workflows/ci.yml
+  h_0a88d9aba8622a 21-22
+.github/workflows/deploy.yml
+  h_0a88d9aba8622a 24-25,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fc7c5d473659408aac41c9343156646a0373ebed",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
