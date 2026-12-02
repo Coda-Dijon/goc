@@ -1,0 +1,202 @@
+.gitignore
+  h_0a88d9aba8622a 1-4
+.github/pull_request_template.md
+  s_86482c3b858b7c::t_d44486afffa4b0 1-14
+.github/workflows/ci.yml
+  s_86482c3b858b7c::t_2c0ce7a827611a 1-41
+.github/workflows/deploy.yml
+  s_86482c3b858b7c::t_d4df83a39ec34a 1-52
+.nvmrc
+  s_86482c3b858b7c::t_af8216e0051856 1
+CONTRIBUTING.md
+  s_86482c3b858b7c::t_7b99fa9827ade1 1-56
+LICENSE
+  s_86482c3b858b7c::t_1e77c33114be5c 1-37
+LICENSE-CONTENT
+  s_86482c3b858b7c::t_005cdcde68849a 1-36
+README.md
+  s_86482c3b858b7c::t_2a109ff1ec55da 1-82
+content/authors.yaml
+  s_86482c3b858b7c::t_051405af267375 1-32
+content/patterns/_template.md
+  s_86482c3b858b7c::t_a5b60303f2e21d 1-79
+content/patterns/abstract-factory.md
+  s_86482c3b858b7c::t_32aa8c94bf3ed0 1-44
+content/patterns/adapter.md
+  s_86482c3b858b7c::t_e96f64683eda4c 1-44
+content/patterns/bridge.md
+  s_86482c3b858b7c::t_1d619ed0070fdd 1-44
+content/patterns/builder.md
+  s_86482c3b858b7c::t_b012b4aa50eebc 1-44
+content/patterns/chain-of-responsibility.md
+  s_86482c3b858b7c::t_25e8f47851b55f 1-44
+content/patterns/command.md
+  s_86482c3b858b7c::t_6a115e491e380e 1-44
+content/patterns/composite.md
+  s_86482c3b858b7c::t_82d49dab906703 1-44
+content/patterns/decorator.md
+  s_86482c3b858b7c::t_4454075f68ebde 1-44
+content/patterns/facade.md
+  s_86482c3b858b7c::t_9bc8853a7e73ee 1-44
+content/patterns/factory-method.md
+  s_86482c3b858b7c::t_a48f646dbd7147 1-44
+content/patterns/flyweight.md
+  s_86482c3b858b7c::t_375a8731f77c09 1-44
+content/patterns/iterator.md
+  s_86482c3b858b7c::t_43cd09a3a8dca5 1-44
+content/patterns/mediator.md
+  s_86482c3b858b7c::t_cecc5fbebd3220 1-44
+content/patterns/memento.md
+  s_86482c3b858b7c::t_0396e942d62603 1-44
+content/patterns/observer.md
+  s_86482c3b858b7c::t_1111e770d4a33a 1-44
+content/patterns/prototype.md
+  s_86482c3b858b7c::t_ff612893664c49 1-44
+content/patterns/proxy.md
+  s_86482c3b858b7c::t_61aef4ae7269f5 1-44
+content/patterns/singleton.md
+  s_86482c3b858b7c::t_4ca4b7686054bc 1-44
+content/patterns/state.md
+  s_86482c3b858b7c::t_39af460b5d0f6d 1-44
+content/patterns/strategy.md
+  s_86482c3b858b7c::t_68cf14728ff0d3 1-161
+content/patterns/template-method.md
+  s_86482c3b858b7c::t_92bd352cc226ce 1-44
+content/patterns/visitor.md
+  s_86482c3b858b7c::t_c5766c41d329f6 1-44
+content/site.yaml
+  s_86482c3b858b7c::t_e8e596e6ac5aeb 1-40
+package-lock.json
+  s_86482c3b858b7c::t_62da8cbac55f52 1-4239
+package.json
+  s_86482c3b858b7c::t_89f086a5e23144 1-44
+public/favicon.svg
+  s_86482c3b858b7c::t_a2b45dadad831a 1
+public/fonts/LICENSE.txt
+  s_86482c3b858b7c::t_8c43944aa6f2ba 1-188
+public/robots.txt
+  s_86482c3b858b7c::t_76441b701b0d4a 1-2
+scripts/audit.ts
+  s_86482c3b858b7c::t_599ce3b29fdafc 1-97
+scripts/check-links.ts
+  s_86482c3b858b7c::t_b6c96543fedc88 1-89
+scripts/ecoindex.ts
+  s_86482c3b858b7c::t_2f34420f976e14 1-24
+scripts/social-preview.ts
+  s_86482c3b858b7c::t_592078daba67a6 1-142
+src/client/code-tabs.ts
+  s_86482c3b858b7c::t_e68865a90f6bb8 1-115
+src/client/family-filter.ts
+  s_86482c3b858b7c::t_738cd35688519b 1-36
+src/client/live-reload.ts
+  s_86482c3b858b7c::t_85a1e6dfdad7b0 1-11
+src/client/search.ts
+  s_86482c3b858b7c::t_339e9aa55642fd 1-89
+src/config.ts
+  s_86482c3b858b7c::t_2e31e1798870ca 1-44
+src/content/authors.ts
+  s_86482c3b858b7c::t_2a609aa51f8ecb 1-68
+src/content/catalogue.ts
+  s_86482c3b858b7c::t_c3f57b148e8041 1-89
+src/content/front-matter.ts
+  s_86482c3b858b7c::t_c85a27eefbf901 1-50
+src/content/load-patterns.ts
+  s_86482c3b858b7c::t_2af78e9ee58dd2 1-47
+src/content/schema.ts
+  s_86482c3b858b7c::t_a9609793ccae8b 1-83
+src/content/site.ts
+  s_86482c3b858b7c::t_f031c77d5d9d60 1-71
+src/content/yaml-issues.ts
+  s_86482c3b858b7c::t_2fa370ba907055 1-20
+src/dev.ts
+  s_86482c3b858b7c::t_f87b5af3d34daa 1-56
+src/errors.ts
+  s_86482c3b858b7c::t_7f94724e5a17b1 1-57
+src/images.ts
+  s_86482c3b858b7c::t_308c1dcacb6983 1-48
+src/markdown/highlight.ts
+  s_86482c3b858b7c::t_c5693b99a8bb00 1-84
+src/markdown/mermaid.ts
+  s_86482c3b858b7c::t_d758f594ec034d 1-115
+src/markdown/pipeline.ts
+  s_86482c3b858b7c::t_fe773d2dff0cfb 1-384
+src/markdown/shiki-theme.ts
+  s_86482c3b858b7c::t_87300c95109357 1-37
+src/new-pattern.ts
+  s_86482c3b858b7c::t_f7f33e791cee26 1-57
+src/render/components.ts
+  s_86482c3b858b7c::t_5724fb064f3917 1-48
+src/render/context.ts
+  s_86482c3b858b7c::t_78ad501bb6cca9 1-23
+src/render/html.ts
+  s_86482c3b858b7c::t_b5a6a26811cb3a 1-48
+src/render/layout.ts
+  s_86482c3b858b7c::t_72dcb6ebe86bd4 1-117
+src/render/pages/authors.ts
+  s_86482c3b858b7c::t_47ef056b9bc0d0 1-101
+src/render/pages/gof.ts
+  s_86482c3b858b7c::t_b4ef276c8f6072 1-158
+src/render/pages/home.ts
+  s_86482c3b858b7c::t_fb5e53f3b56e3a 1-94
+src/render/pages/misc.ts
+  s_86482c3b858b7c::t_98e70978550800 1-43
+src/render/pages/pattern.ts
+  s_86482c3b858b7c::t_c7c442233dc790 1-122
+src/server.ts
+  s_86482c3b858b7c::t_ff12997397f66a 1-59
+src/styles/site.css
+  s_86482c3b858b7c::t_cd3f6787fc3e44 1-446
+test/authors.test.ts
+  s_86482c3b858b7c::t_e82aa9efe1a8ee 1-42
+test/build.test.ts
+  s_86482c3b858b7c::t_72f97c9ca8e00c 1-53
+test/catalogue.test.ts
+  s_86482c3b858b7c::t_d6ece09d432da2 1-67
+test/contrast.test.ts
+  s_86482c3b858b7c::t_60d8184c575caa 1-58
+test/ecoindex.test.ts
+  s_86482c3b858b7c::t_a012e6ce14606d 1-16
+test/front-matter.test.ts
+  s_86482c3b858b7c::t_d4af42c85e3bf3 1-47
+test/helpers.ts
+  s_86482c3b858b7c::t_e39c523a29c9e4 1-26
+test/layout.test.ts
+  s_86482c3b858b7c::t_01a44fa440958c 1-65
+test/load-patterns.test.ts
+  s_86482c3b858b7c::t_fe86abf2fa44d0 1-72
+test/markdown.test.ts
+  s_86482c3b858b7c::t_9c57228630f396 1-159
+test/mermaid.test.ts
+  s_86482c3b858b7c::t_01e23e7f77b121 1-21
+test/new-pattern.test.ts
+  s_86482c3b858b7c::t_6ab07e6e66738c 1-32
+test/schema.test.ts
+  s_86482c3b858b7c::t_635de8424378e3 1-79
+tsconfig.client.json
+  s_86482c3b858b7c::t_e019dcdea29b69 1-18
+tsconfig.json
+  s_86482c3b858b7c::t_dbe6369874b2f1 1-21
+src/build.ts
+  h_0a88d9aba8622a 1-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "67c3320282b31f9d1e566741c99705929517100e",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_86482c3b858b7c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "be11c95c-7c55-4dbb-9333-386edd0fe266",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
