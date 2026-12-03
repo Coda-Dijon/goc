@@ -1,0 +1,49 @@
+src/markdown/mermaid.ts
+  s_a6c65e6b900a68::t_641aba2c930f8c 52-84,97-106,110-111
+  s_a6c65e6b900a68::t_18f95e018d77ee 107-108
+  s_a6c65e6b900a68::t_cd1faa4fb53138 85-96,109
+.github/greenit-urls.yaml
+  s_a6c65e6b900a68::t_5aa09e5caf3b7a 1
+test/mermaid.test.ts
+  s_a6c65e6b900a68::t_2916075611e6d2 3,22-34
+  s_a6c65e6b900a68::t_e6337e6ac2f925 35
+README.md
+  s_a6c65e6b900a68::t_c61ade836749ee 51
+  s_a6c65e6b900a68::t_afba3bd12e14d9 35
+.github/workflows/ci.yml
+  s_a6c65e6b900a68::t_afba3bd12e14d9 42
+src/markdown/highlight.ts
+  s_a6c65e6b900a68::t_cd1faa4fb53138 61-63,66-72,76-78,81-95,98-102,104
+  s_a6c65e6b900a68::t_2eba78a7181c07 43-46,50,60,64-65,73-75,79-80,96-97,103
+  s_a6c65e6b900a68::t_d04f39d151f82d 105
+src/build.ts
+  s_a6c65e6b900a68::t_834d6526de268b 16-17,67-71,73,80,96
+  s_a6c65e6b900a68::t_e9996792a13d2a 157
+src/markdown/pipeline.ts
+  s_a6c65e6b900a68::t_62f621a00e08bc 13,38-39,62,246-247,250,384
+src/minify.ts
+  s_a6c65e6b900a68::t_dd420f413bbe18 1-52
+test/minify.test.ts
+  s_a6c65e6b900a68::t_4d0ee35deea354 6
+  s_a6c65e6b900a68::t_2916075611e6d2 1-5,7-24
+test/markdown.test.ts
+  s_a6c65e6b900a68::t_2916075611e6d2 153,161-167
+  s_a6c65e6b900a68::t_2eba78a7181c07 97-98
+  s_a6c65e6b900a68::t_c6c528725b90a9 168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b8187c2213cf4981022b6aca483c7dc7f08dbe3b",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
