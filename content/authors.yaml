@@ -30,3 +30,11 @@
   name: Dominique Brouillon
   track: Bachelor Concepteur Développeur d'Applications
   promo: "2028"
+
+- id: luisa-hub12
+  name: Luisa Couette
+  track: Bachelor Développeur Fullstack
+  promo: "2028"
+  photo: luisa-hub12.png
+  links:
+    - { label: LinkedIn, url: "https://www.linkedin.com/in/luisa-couette-3a06a2387/" }
