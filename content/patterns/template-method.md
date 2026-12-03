@@ -35,10 +35,7 @@ Imaginez une pizzeria qui propose **20 pizzas différentes** (Reine, 4 Fromages,
 
 ## Solution
 
-Plutôt que de tout réécrire dans chaque fiche, on centralise le déroulement dans **une grande fiche modèle** qui réunit les étapes fixes (pâte, cuisson, mise en boîte) dans le bon ordre et laisse un trou pour la garniture :
-
-- **Pizza Reine :** sauce tomate, jambon, champignons.
-- **Pizza 4 Fromages :** crème, mozzarella, chèvre, bleu, emmental.
+Plutôt que de tout réécrire dans chaque fiche, on centralise le déroulement dans **une grande fiche modèle** qui réunit les étapes fixes (pâte, cuisson, mise en boîte) dans le bon ordre et laisse un trou pour la garniture : la *Pizza Reine* complète l'étape 2 avec sauce tomate, jambon et champignons, tandis que la *4 Fromages* y met crème, mozzarella, chèvre, bleu et emmental.
 
 :::a-retenir
 La *Template Method* est une **recette à trous** : l'ordre des étapes est fixé une fois pour toutes dans la classe mère, et les sous-classes remplissent uniquement la partie qui change selon le cas.
@@ -170,6 +167,14 @@ class PizzaQuatreFromages(Pizza):
 - Plusieurs variantes partagent le même enchaînement d'étapes et ne diffèrent que sur certaines opérations précises.
 - Vous voulez factoriser les étapes communes à un seul endroit pour éviter la duplication et les oublis lors d'une mise à jour.
 - Vous souhaitez garder le contrôle sur l'ordre d'exécution tout en laissant les sous-classes personnaliser des points précis.
+
+## Exercice
+
+Modélisez une machine à boissons chaudes (`BoissonChaude`) dont la Template Method `preparer()` enchaîne : faire bouillir l'eau, infuser, verser dans la tasse et ajouter des condiments.
+
+1. Définissez la classe abstraite BoissonChaude avec les étapes fixes (faire bouillir l'eau, verser dans la tasse) et l'étape abstraite infuser.
+2. Ajoutez un hook ajouterCondiments (méthode protégée vide par défaut) appelé en fin de préparation.
+3. Implémentez Cafe (ajoute lait et sucre) et The (sans condiment par défaut ou avec citron), puis vérifiez l'ordre affiché.
 
 ## Avantages et limites
 
