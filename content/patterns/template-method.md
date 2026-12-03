@@ -21,12 +21,7 @@ source: https://refactoring.guru/fr/design-patterns/template-method
 
 ## Problème
 
-Imaginez une pizzeria qui propose **20 pizzas différentes** (Reine, 4 Fromages, etc.). Pour préparer n'importe quelle pizza, le cuisinier suit toujours les mêmes étapes :
-
-1. Étaler la pâte
-2. Ajouter les ingrédients de la pizza
-3. Cuire au four pendant 10 minutes
-4. Couper et mettre en boîte
+Imaginez une pizzeria qui propose 20 pizzas différentes (Reine, 4 Fromages, etc.). Pour préparer n'importe quelle pizza, le cuisinier suit toujours les mêmes étapes : étaler la pâte, ajouter la garniture, cuire au four pendant 10 minutes, puis couper et mettre en boîte.
 
 À chaque commande, le cuisinier doit consulter la fiche de la pizza et vérifier que chaque étape est bien réalisée, tout en cherchant les bons ingrédients parmi toutes les fiches. Cela pose deux problèmes :
 
@@ -35,7 +30,7 @@ Imaginez une pizzeria qui propose **20 pizzas différentes** (Reine, 4 Fromages,
 
 ## Solution
 
-Plutôt que de tout réécrire dans chaque fiche, on centralise le déroulement dans **une grande fiche modèle** qui réunit les étapes fixes (pâte, cuisson, mise en boîte) dans le bon ordre et laisse un trou pour la garniture : la *Pizza Reine* complète l'étape 2 avec sauce tomate, jambon et champignons, tandis que la *4 Fromages* y met crème, mozzarella, chèvre, bleu et emmental.
+Plutôt que de tout réécrire dans chaque fiche, on centralise le déroulement dans une grande fiche modèle qui réunit les étapes fixes (pâte, cuisson, mise en boîte) dans le bon ordre et laisse un trou pour la garniture : la *Pizza Reine* complète l'étape 2 avec sauce tomate, jambon et champignons, tandis que la *4 Fromages* y met crème, mozzarella, chèvre, bleu et emmental.
 
 :::a-retenir
 La *Template Method* est une **recette à trous** : l'ordre des étapes est fixé une fois pour toutes dans la classe mère, et les sous-classes remplissent uniquement la partie qui change selon le cas.
@@ -46,14 +41,11 @@ La *Template Method* est une **recette à trous** : l'ordre des étapes est fix�
 ```mermaid
 classDiagram
   accTitle: Structure du pattern Template Method
-  accDescr: Pizza est une classe abstraite qui définit la méthode preparer et les étapes fixes etalerPate, cuire et mettreEnBoite, tout en déclarant la méthode abstraite ajouterGarniture implémentée par PizzaReine et PizzaQuatreFromages.
+  accDescr: Pizza est une classe abstraite qui définit la méthode preparer et déclare la méthode abstraite ajouterGarniture implémentée par PizzaReine et PizzaQuatreFromages.
   class Pizza {
     <<abstract>>
     +preparer()
-    -etalerPate()
     #ajouterGarniture()*
-    -cuire()
-    -mettreEnBoite()
   }
   class PizzaReine {
     #ajouterGarniture()
@@ -86,10 +78,6 @@ abstract class Pizza {
 class PizzaReine extends Pizza {
   protected ajouterGarniture() { console.log("2. Sauce tomate, jambon, champignons"); }
 }
-
-class PizzaQuatreFromages extends Pizza {
-  protected ajouterGarniture() { console.log("2. Crème, mozzarella, chèvre, bleu, emmental"); }
-}
 ```
 
 ```java group="pizza" title="Pizzeria.java" {2-7}
@@ -109,10 +97,6 @@ abstract class Pizza {
 class PizzaReine extends Pizza {
   @Override protected void ajouterGarniture() { System.out.println("2. Sauce tomate, jambon, champignons"); }
 }
-
-class PizzaQuatreFromages extends Pizza {
-  @Override protected void ajouterGarniture() { System.out.println("2. Crème, mozzarella, chèvre, bleu, emmental"); }
-}
 ```
 
 ```cs group="pizza" title="Pizzeria.cs" {2-7}
@@ -131,10 +115,6 @@ abstract class Pizza {
 
 class PizzaReine : Pizza {
   protected override void AjouterGarniture() => Console.WriteLine("2. Sauce tomate, jambon, champignons");
-}
-
-class PizzaQuatreFromages : Pizza {
-  protected override void AjouterGarniture() => Console.WriteLine("2. Crème, mozzarella, chèvre, bleu, emmental");
 }
 ```
 
@@ -157,9 +137,6 @@ class Pizza(ABC):
 
 class PizzaReine(Pizza):
     def ajouter_garniture(self): print("2. Sauce tomate, jambon, champignons")
-
-class PizzaQuatreFromages(Pizza):
-    def ajouter_garniture(self): print("2. Crème, mozzarella, chèvre, bleu, emmental")
 ```
 
 ## Quand l'utiliser
@@ -172,7 +149,34 @@ class PizzaQuatreFromages(Pizza):
 
 Imaginez une machine à boissons qui propose du thé et du café. Dans les deux cas, la recette suit toujours le même ordre : faire chauffer l'eau, infuser (sachet de thé ou café moulu), verser dans la tasse, puis ajouter un petit plus (citron pour le thé, lait et sucre pour le café).
 
-En vous inspirant du modèle de la pizza, créez une fiche modèle `Boisson` avec une méthode `preparer()`, puis deux sous-classes `The` et `Cafe` qui ne remplissent que les deux étapes qui changent.
+En vous inspirant du modèle de la pizza, créez une fiche modèle Boisson avec une méthode `preparer()`, puis deux sous-classes The et Cafe qui ne remplissent que les deux étapes qui changent.
+
+**Solution (ne regardez pas avant d'avoir essayé !) :**
+
+```java title="CorrectionBoisson.java"
+abstract class Boisson {
+  public final void preparer() {
+    chaufferEau();
+    infuser();
+    verser();
+    ajouterSupplement();
+  }
+  private void chaufferEau() { System.out.println("1. Chauffer l'eau"); }
+  private void verser() { System.out.println("3. Verser dans la tasse"); }
+  protected abstract void infuser();
+  protected abstract void ajouterSupplement();
+}
+
+class The extends Boisson {
+  protected void infuser() { System.out.println("2. Infuser le thé"); }
+  protected void ajouterSupplement() { System.out.println("4. Ajouter du citron"); }
+}
+
+class Cafe extends Boisson {
+  protected void infuser() { System.out.println("2. Passer le café"); }
+  protected void ajouterSupplement() { System.out.println("4. Ajouter lait et sucre"); }
+}
+```
 
 ## Avantages et limites
 
