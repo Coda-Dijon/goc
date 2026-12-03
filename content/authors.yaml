@@ -30,3 +30,10 @@
   name: Dominique Brouillon
   track: Bachelor Concepteur Développeur d'Applications
   promo: "2028"
+
+- id: thomas-lombardot
+  name: Thomas Lombardot
+  track: Bachelor Développeur Fullstack
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/tlombardot" }
