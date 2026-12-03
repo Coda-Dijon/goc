@@ -30,3 +30,10 @@
   name: Dominique Brouillon
   track: Bachelor Concepteur Développeur d'Applications
   promo: "2028"
+
+- id: jean-nicolas-arriero
+  name: Jean-Nicolas ARRIERO
+  track: Bachelor Concepteur Développeur d'Applications
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/Jean-Nicolas21" }
