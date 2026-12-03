@@ -1,0 +1,19 @@
+test/build.test.ts.snapshot
+  s_19a7f9473686ca::t_b25603bd842e5a 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "422fdd98221d55413aa5237e5dd1a4fef8db3609",
+  "prompts": {},
+  "sessions": {
+    "s_19a7f9473686ca": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03cb4d62-31d2-4866-9c06-3d9a157781a9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
