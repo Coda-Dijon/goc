@@ -1,0 +1,48 @@
+test/white-paper.test.ts
+  s_a6c65e6b900a68::t_5a3ec28126d539 1-6,8-31
+  s_a6c65e6b900a68::t_29a188db8c5ab1 7
+src/server.ts
+  s_a6c65e6b900a68::t_948eff0e663365 17
+src/build.ts
+  s_a6c65e6b900a68::t_29a188db8c5ab1 175
+  s_a6c65e6b900a68::t_948eff0e663365 22-23,31,53,173-174,176-184,195,203
+README.md
+  s_a6c65e6b900a68::t_834b3657657b02 33,48
+  s_a6c65e6b900a68::t_29a188db8c5ab1 20,32
+src/render/pages/home.ts
+  s_a6c65e6b900a68::t_29a188db8c5ab1 84,86,89
+  s_a6c65e6b900a68::t_13292f828ba31c 2,83,85,87-88,90-91
+  s_a6c65e6b900a68::t_de8360785b0488 92
+test/build.test.ts
+  s_a6c65e6b900a68::t_29a188db8c5ab1 37,40,46
+  s_a6c65e6b900a68::t_ed24e80a5110d2 38-39,41-45,47-48
+src/pdf.ts
+  s_a6c65e6b900a68::t_bb48e88b7ef674 1-28,30-54
+  s_a6c65e6b900a68::t_29a188db8c5ab1 29
+src/render/layout.ts
+  s_a6c65e6b900a68::t_29a188db8c5ab1 64-65
+  s_a6c65e6b900a68::t_13292f828ba31c 66-70,120
+src/render/pages/white-paper.ts
+  s_a6c65e6b900a68::t_29a188db8c5ab1 8,10-11,14,141,143,156,174
+  s_a6c65e6b900a68::t_bd3e8339fe1d44 132-135,219,226
+  s_a6c65e6b900a68::t_192bc95ffb22bd 1-7,9,12-13,15-131,136-140,142,144-155,157-173,175-218,220-225,227-254
+src/render/context.ts
+  s_a6c65e6b900a68::t_29a188db8c5ab1 23
+  s_a6c65e6b900a68::t_948eff0e663365 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bf2e4413828ed3eb1a63742477ae0c90bbfeca8e",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
