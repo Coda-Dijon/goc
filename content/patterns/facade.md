@@ -10,7 +10,7 @@ scope: [object]
 intent: "Cacher un sous-système complexe derrière une interface simple."
 authors: [remy-martinot]
 updated: 2026-11-30
-status: draft
+status: published
 related:
   - { id: adapter, relation: "simplifie un sous-système plutôt que de convertir une interface existante" }
 source: https://refactoring.guru/fr/design-patterns/facade
