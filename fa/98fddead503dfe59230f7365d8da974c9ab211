@@ -1,0 +1,24 @@
+src/markdown/highlight.ts
+  s_a6c65e6b900a68::t_c8bdc81b552506 43
+src/styles/site.css
+  s_a6c65e6b900a68::t_38871cf6adf218 357-364
+test/markdown.test.ts
+  s_a6c65e6b900a68::t_0244742e6a4945 156
+  s_a6c65e6b900a68::t_e28b65817f13dd 155,157-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fa98fddead503dfe59230f7365d8da974c9ab211",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
