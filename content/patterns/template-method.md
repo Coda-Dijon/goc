@@ -170,11 +170,9 @@ class PizzaQuatreFromages(Pizza):
 
 ## Exercice
 
-Modélisez une machine à boissons chaudes (`BoissonChaude`) dont la Template Method `preparer()` enchaîne : faire bouillir l'eau, infuser, verser dans la tasse et ajouter des condiments.
+Imaginez une machine à boissons qui propose du thé et du café. Dans les deux cas, la recette suit toujours le même ordre : faire chauffer l'eau, infuser (sachet de thé ou café moulu), verser dans la tasse, puis ajouter un petit plus (citron pour le thé, lait et sucre pour le café).
 
-1. Définissez la classe abstraite BoissonChaude avec les étapes fixes (faire bouillir l'eau, verser dans la tasse) et l'étape abstraite infuser.
-2. Ajoutez un hook ajouterCondiments (méthode protégée vide par défaut) appelé en fin de préparation.
-3. Implémentez Cafe (ajoute lait et sucre) et The (sans condiment par défaut ou avec citron), puis vérifiez l'ordre affiché.
+En vous inspirant du modèle de la pizza, créez une fiche modèle `Boisson` avec une méthode `preparer()`, puis deux sous-classes `The` et `Cafe` qui ne remplissent que les deux étapes qui changent.
 
 ## Avantages et limites
 
