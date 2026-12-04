@@ -31,6 +31,50 @@
   track: Bachelor Concepteur Développeur d'Applications
   promo: "2028"
 
+- id: lord-darill
+  name: AD. Darill
+  track: Bachelor Concepteur Développeur d'Applications
+  promo: "2028"
+  photo: camille-exemple.jpg
+  links:
+    - { label: GitHub, url: "https://github.com/Lord-Einstein/" }
+
+- id: thomas-lombardot
+  name: Thomas Lombardot
+  track: Bachelor Développeur Fullstack
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/tlombardot" }
+
+- id: luisa-hub12
+  name: Luisa Couette
+  track: Bachelor Développeur Fullstack
+  promo: "2028"
+  photo: luisa-hub12.png
+  links:
+    - { label: GitHub, url: "https://github.com/Luisa-hub12" }
+
+- id: jean-nicolas-arriero
+  name: Jean-Nicolas ARRIERO
+  track: Bachelor Concepteur Développeur d'Applications
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/Jean-Nicolas21" }
+
+- id: remy-martinot
+  name: Rémy Martinot
+  track: Bachelor Développeur Fullstack
+  promo: "2028"
+
+- id: clemence-dasse
+  name: Clémence Dassé
+  track: Bachelor Concepteur Développeur d'Applications
+  promo: "2028"
+  photo: clemence-dasse.jpg
+  links:
+    - { label: GitHub, url: "https://github.com/CDasse" }
+    - { label: Linkedin, url: "https://www.linkedin.com/in/cl%C3%A9mence-dass%C3%A9-47a85a38b/" }
+
 - id: adam-valsan
   name: Adam Valsan
   track: Bachelor Développeur Fullstack
