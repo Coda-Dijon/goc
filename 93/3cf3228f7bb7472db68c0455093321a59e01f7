@@ -1,0 +1,23 @@
+src/build.ts
+  s_a6c65e6b900a68::t_597d164ee38716 138
+test/markdown.test.ts
+  s_a6c65e6b900a68::t_597d164ee38716 169-176
+src/markdown/pipeline.ts
+  s_a6c65e6b900a68::t_597d164ee38716 46-47,108-118,386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "933cf3228f7bb7472db68c0455093321a59e01f7",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
