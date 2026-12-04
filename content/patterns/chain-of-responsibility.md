@@ -16,12 +16,7 @@ related:
 source: https://refactoring.guru/fr/design-patterns/chain-of-responsibility
 ---
 
-<!-- Squelette à compléter : suivez content/patterns/_template.md, ajoutez-vous dans authors,
-     puis passez status à published. Cette fiche n'apparaît pas dans le build de production. -->
-
-# Le Design Pattern *Chain of Responsibility* (Chaîne de responsabilité)
-
-## 1. Définitions et fondamentaux
+## Définitions et fondamentaux
 
 ### Qu'est-ce qu'un *design pattern* ?
 
@@ -43,6 +38,8 @@ Quand un *handler* reçoit la requête, il a un rôle simple et autonome : soit 
 
 ```mermaid
 classDiagram
+    accTitle: Diagramme de classes générique du Chain of Responsibility
+    accDescr: Le client envoie la requête à un Handler abstrait, qui garde une référence vers le handler suivant (next) et expose setNext, handle et passToNext. ConcreteHandlerA et ConcreteHandlerB héritent de Handler et implémentent handle.
     class Client
 
     class Handler {
@@ -67,7 +64,7 @@ classDiagram
     Handler <|-- ConcreteHandlerB
 ```
 
-## 2. Contexte : l'analogie des deux aéroports
+## Contexte : l'analogie des deux aéroports
 
 Pour voir concrètement à quoi sert ce pattern, prenons le parcours d'embarquement dans deux aéroports qui fonctionnent différemment. Dans cette analogie, **le passager représente la requête** qui arrive dans notre système, et **les contrôles représentent les vérifications** à passer avant de pouvoir monter dans l'avion.
 
@@ -109,7 +106,7 @@ Imaginons maintenant que l'aéroport grandisse et doive gérer **5 typologies de
 
 C'est là que la différence entre l'Aéroport A et l'Aéroport B devient flagrante, aussi bien dans le monde réel que dans notre code.
 
-## 3. Exposition du problème : l'Aéroport A en code
+## Exposition du problème : l'Aéroport A en code
 
 On peut représenter un passager (notre requête) avec un simple `record` Java :
 
@@ -192,7 +189,7 @@ Sur un vrai projet, chaque `if` cache souvent des dizaines de lignes (appels à 
 * **Violation du SRP (*Single Responsibility Principle*) :** La classe `AeroportA` gère en même temps les billets, les badges, les scanners, les passeports et les visas.
 * **Conflits en équipe :** Si trois développeurs doivent modifier en même temps les règles du billet, du scanner et du visa, tout le monde travaille dans le même fichier et les conflits Git s'enchaînent.
 
-## 4. La solution : l'Aéroport B avec *Chain of Responsibility*
+## La solution : l'Aéroport B avec *Chain of Responsibility*
 
 En appliquant le *Chain of Responsibility*, on transforme chaque poste de contrôle de l'Aéroport B en un **handler** indépendant.
 
@@ -200,6 +197,8 @@ En appliquant le *Chain of Responsibility*, on transforme chaque poste de contr�
 
 ```mermaid
 classDiagram
+    accTitle: Diagramme de classes de l'Aéroport B
+    accDescr: ControleHandler est une classe abstraite qui vérifie un Passager et garde une référence vers le contrôle suivant. Cinq handlers concrets en héritent : BilletHandler, BadgeHandler, ScannerHandler, PasseportHandler et VisaHandler, chacun avec sa méthode verifier.
     class Passager {
         +typeVol: String
         +aBillet: boolean
@@ -351,7 +350,7 @@ Avec ce découpage, faire évoluer le projet devient beaucoup plus simple. Si on
 
 De la même façon, si la règle du scanner évolue, on ne modifie que `ScannerHandler` : tous les parcours (Hors-Schengen, Intérieur, Transit, Équipage) profitent de la mise à jour immédiatement, sans duplication. Enfin, réordonner deux vérifications ou créer une nouvelle typologie de vol ne demande que quelques lignes de configuration, sans toucher au cœur des contrôles.
 
-## 5. Avantages et inconvénients
+## Avantages et inconvénients
 
 ### Avantages
 
@@ -368,7 +367,7 @@ Le piège principal de ce pattern, c'est **l'over-engineering sur une codebase s
 
 Enfin, il existe un **risque de requête non traitée**. Dans les variantes où l'on attend qu'un *handler* prenne en charge une demande (comme un SAV téléphonique), si aucun maillon ne se déclare compétent et qu'on n'a pas prévu de filet de sécurité en fin de chaîne, la requête peut passer à la trappe silencieusement.
 
-## 6. Liens avec d'autres *design patterns*
+## Liens avec d'autres *design patterns*
 
 Dans la pratique, le *Chain of Responsibility* se combine très bien avec certains patterns, mais il est aussi souvent confondu avec d'autres qui lui ressemblent en surface.
 
