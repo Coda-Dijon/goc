@@ -1,0 +1,46 @@
+src/styles/site.css
+  s_a6c65e6b900a68::t_cf6934c16fede8 377-410,486,495
+test/build.test.ts
+  s_a6c65e6b900a68::t_cf6934c16fede8 34-35
+content/patterns/chain-of-responsibility.md
+  s_a6c65e6b900a68::t_cf6934c16fede8 11,13,19,21,23,25,27,29,31,33,35,37,39-43,45-51,53-388
+content/patterns/strategy.md
+  s_a6c65e6b900a68::t_cf6934c16fede8 12,23,25,27-45,49-74,76,82-87,89,91,93-96,99-161,163,165-179,182-185,188,190,192-197,200-204,207-210,213-217,220-226,228,230-232,234-245,249-251,253,256-257,259,262,264,266-280,283,287-290,292-295,298-300,302-303,305-309,311-319,322-324,326-327,329-340,342-353,355-678,680,682-685
+src/build.ts
+  s_a6c65e6b900a68::t_cf6934c16fede8 79,87
+content/authors.yaml
+  s_a6c65e6b900a68::t_cf6934c16fede8 34-67,76
+  s_a6c65e6b900a68::t_f649b8646a3ae6 68
+content/patterns/builder.md
+  s_a6c65e6b900a68::t_cf6934c16fede8 2,8,12-14,17-18,22-24,28-34,38-63,67-93,97-393,397-403,407-445
+src/render/context.ts
+  s_a6c65e6b900a68::t_cf6934c16fede8 9
+content/patterns/facade.md
+  s_a6c65e6b900a68::t_cf6934c16fede8 7,11,13,15,21-23,27-33,37-58,62-159,163-165,169-177
+src/server.ts
+  s_a6c65e6b900a68::t_cf6934c16fede8 53-57
+src/render/pages/pattern.ts
+  s_a6c65e6b900a68::t_cf6934c16fede8 119
+test/layout.test.ts
+  s_a6c65e6b900a68::t_cf6934c16fede8 14
+src/client/code-tools.ts
+  s_a6c65e6b900a68::t_cf6934c16fede8 1-252
+content/patterns/template-method.md
+  s_a6c65e6b900a68::t_cf6934c16fede8 11-14,16-18,24-29,33-37,41-60,64-140,144-179,183-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9141243e5baff898411fa200aecd3346d208b4d2",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
