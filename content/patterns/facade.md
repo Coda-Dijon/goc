@@ -59,7 +59,7 @@ classDiagram
 
 ## Code
 
-```ts group="exemple" title="MediaFacade.ts" {15-20}
+```ts group="exemple" title="MediaFacade.ts" {17-23}
 class VideoDecoder {
   decode(file: string): string {
     return `decoded(${file})`;
@@ -85,7 +85,7 @@ export class MediaFacade {
 }
 ```
 
-```java group="exemple" title="MediaFacade.java" {15-20}
+```java group="exemple" title="MediaFacade.java" {17-23}
 class VideoDecoder {
   String decode(String file) {
     return "decoded(" + file + ")";
@@ -111,7 +111,7 @@ public class MediaFacade {
 }
 ```
 
-```cs group="exemple" title="MediaFacade.cs" {15-20}
+```cs group="exemple" title="MediaFacade.cs" {16-24}
 public class VideoDecoder
 {
   public string Decode(string file) => $"decoded({file})";
@@ -154,7 +154,7 @@ class VideoRenderer:
 class MediaFacade:
     def convert(self, file: str, fmt: str) -> None:
         raw = VideoDecoder().decode(file)
-        audio = new AudioMixer().normalize(raw)
+        audio = AudioMixer().normalize(raw)
         VideoRenderer().render(audio, fmt)
 ```
 
