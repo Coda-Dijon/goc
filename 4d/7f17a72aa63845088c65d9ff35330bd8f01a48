@@ -1,0 +1,19 @@
+content/patterns/facade.md
+  s_a6c65e6b900a68::t_71079cd0d07782 62,88,114,157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4d7f17a72aa63845088c65d9ff35330bd8f01a48",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
