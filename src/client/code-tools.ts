@@ -1,8 +1,8 @@
 /**
  * Outils des blocs de code et des diagrammes (amélioration progressive : sans JavaScript, rien ne change).
- * - Code : bouton « Copier » (le texte du bloc, sans les numéros de ligne, qui sont du CSS).
- * - Diagramme Mermaid : « Copier » (image PNG, styles et polices embarqués) et « Plein écran »
- *   (fenêtre modale <dialog>, en plein écran quand le navigateur le permet ; Échap ou « Fermer » pour sortir).
+ * - Code : bouton bouton copier (le texte du bloc, sans les numéros de ligne, qui sont du CSS).
+ * - Diagramme Mermaid : bouton copier (image PNG, styles et polices embarqués) et bouton plein écran
+ *   (fenêtre modale <dialog>, en plein écran quand le navigateur le permet ; Échap ou bouton fermer pour sortir).
  */
 
 const status = document.createElement('p');
@@ -15,23 +15,39 @@ function announce(message: string): void {
   setTimeout(() => (status.textContent = message), 50);
 }
 
-function toolButton(label: string, accessibleName: string, onClick: (button: HTMLButtonElement) => void | Promise<void>): HTMLButtonElement {
+/** Icônes (traits en currentColor, masquées aux lecteurs d'écran : le bouton porte son nom accessible). */
+const ICONS = {
+  copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/>',
+  expand: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+  close: '<path d="M6 6l12 12M18 6 6 18"/>',
+  done: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  download: '<path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/>',
+  error: '<path d="M12 7v6m0 4h.01"/><circle cx="12" cy="12" r="9"/>',
+} as const;
+type Icon = keyof typeof ICONS;
+
+function setIcon(button: HTMLButtonElement, icon: Icon): void {
+  button.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICONS[icon]}</svg>`;
+  button.dataset.icon = icon;
+}
+
+function toolButton(icon: Icon, accessibleName: string, onClick: (button: HTMLButtonElement) => void | Promise<void>): HTMLButtonElement {
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'figure-tools__button';
-  button.textContent = label;
   button.setAttribute('aria-label', accessibleName);
+  button.title = accessibleName; // infobulle au survol
+  setIcon(button, icon);
   button.addEventListener('click', () => void onClick(button));
   return button;
 }
 
-/** Retour visuel bref sur le bouton, doublé d'une annonce pour les lecteurs d'écran. */
-function feedback(button: HTMLButtonElement, label: string, message: string): void {
-  const initial = button.dataset.label ?? button.textContent ?? '';
-  button.dataset.label = initial;
-  button.textContent = label;
+/** Retour visuel bref (icône), doublé d'une annonce pour les lecteurs d'écran. */
+function feedback(button: HTMLButtonElement, icon: Icon, message: string): void {
+  const initial = (button.dataset.initial ??= button.dataset.icon) as Icon;
+  setIcon(button, icon);
   announce(message);
-  setTimeout(() => (button.textContent = initial), 2000);
+  setTimeout(() => setIcon(button, initial), 2000);
 }
 
 function toolbar(figure: HTMLElement, ...buttons: HTMLButtonElement[]): void {
@@ -49,12 +65,12 @@ document.querySelectorAll<HTMLElement>('figure.code').forEach((figure) => {
   if (!code || !navigator.clipboard) return;
   toolbar(
     figure,
-    toolButton('Copier', 'Copier le code', async (button) => {
+    toolButton('copy', 'Copier le code', async (button) => {
       try {
         await navigator.clipboard.writeText(code.textContent ?? '');
-        feedback(button, 'Copié', 'Code copié dans le presse-papiers');
+        feedback(button, 'done', 'Code copié dans le presse-papiers');
       } catch {
-        feedback(button, 'Échec', 'Impossible de copier le code');
+        feedback(button, 'error', 'Impossible de copier le code');
       }
     }),
   );
@@ -153,7 +169,7 @@ async function copyDiagram(svg: SVGSVGElement, button: HTMLButtonElement): Promi
   try {
     // La promesse est passée telle quelle : Safari exige d'appeler write() pendant le clic.
     await navigator.clipboard.write([new ClipboardItem({ 'image/png': png })]);
-    feedback(button, 'Copié', 'Diagramme copié dans le presse-papiers (image)');
+    feedback(button, 'done', 'Diagramme copié dans le presse-papiers (image)');
   } catch {
     // Copie d'image refusée ou non prise en charge : on télécharge le PNG à la place.
     try {
@@ -162,9 +178,9 @@ async function copyDiagram(svg: SVGSVGElement, button: HTMLButtonElement): Promi
       link.download = `${svg.id || 'diagramme'}.png`;
       link.click();
       setTimeout(() => URL.revokeObjectURL(link.href), 1000);
-      feedback(button, 'Téléchargé', 'Copie impossible : le diagramme a été téléchargé en PNG');
+      feedback(button, 'download', 'Copie impossible : le diagramme a été téléchargé en PNG');
     } catch {
-      feedback(button, 'Échec', 'Impossible de copier le diagramme');
+      feedback(button, 'error', 'Impossible de copier le diagramme');
     }
   }
 }
@@ -177,7 +193,9 @@ function openFullscreen(svg: SVGSVGElement, opener: HTMLButtonElement): void {
   const close = document.createElement('button');
   close.type = 'button';
   close.className = 'figure-tools__button diagram-dialog__close';
-  close.textContent = 'Fermer';
+  close.setAttribute('aria-label', 'Fermer le plein écran');
+  close.title = 'Fermer (Échap)';
+  setIcon(close, 'close');
   const stage = document.createElement('div');
   stage.className = 'diagram diagram-dialog__stage'; // .diagram : les règles de style du diagramme s'appliquent
   const placeholder = document.createComment('diagramme en plein écran');
@@ -207,10 +225,10 @@ document.querySelectorAll<HTMLElement>('figure.diagram').forEach((figure) => {
   const svg = figure.querySelector<SVGSVGElement>(':scope > svg');
   if (!svg) return;
   const buttons = [
-    toolButton('Plein écran', 'Afficher le diagramme en plein écran', (button) => openFullscreen(svg, button)),
+    toolButton('expand', 'Afficher le diagramme en plein écran', (button) => openFullscreen(svg, button)),
   ];
   if (navigator.clipboard && 'ClipboardItem' in window) {
-    buttons.unshift(toolButton('Copier', 'Copier le diagramme (image)', (button) => copyDiagram(svg, button)));
+    buttons.unshift(toolButton('copy', 'Copier le diagramme (image)', (button) => copyDiagram(svg, button)));
   }
   toolbar(figure, ...buttons);
 });
