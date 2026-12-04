@@ -31,23 +31,35 @@ function setIcon(button: HTMLButtonElement, icon: Icon): void {
   button.dataset.icon = icon;
 }
 
-function toolButton(icon: Icon, accessibleName: string, onClick: (button: HTMLButtonElement) => void | Promise<void>): HTMLButtonElement {
+function toolButton(icon: Icon, tooltip: string, accessibleName: string, onClick: (button: HTMLButtonElement) => void | Promise<void>): HTMLButtonElement {
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'figure-tools__button';
   button.setAttribute('aria-label', accessibleName);
-  button.title = accessibleName; // infobulle au survol
+  button.dataset.tooltip = tooltip; // infobulle CSS, au survol et au focus clavier
   setIcon(button, icon);
   button.addEventListener('click', () => void onClick(button));
+  // WCAG 1.4.13 : Échap masque l'infobulle sans déplacer le pointeur ni le focus.
+  button.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !button.closest('dialog')) button.classList.add('is-tooltip-dismissed');
+  });
+  const reset = () => button.classList.remove('is-tooltip-dismissed');
+  button.addEventListener('blur', reset);
+  button.addEventListener('mouseleave', reset);
   return button;
 }
 
 /** Retour visuel bref (icône), doublé d'une annonce pour les lecteurs d'écran. */
-function feedback(button: HTMLButtonElement, icon: Icon, message: string): void {
+function feedback(button: HTMLButtonElement, icon: Icon, tooltip: string, message: string): void {
   const initial = (button.dataset.initial ??= button.dataset.icon) as Icon;
+  const initialTooltip = (button.dataset.initialTooltip ??= button.dataset.tooltip);
   setIcon(button, icon);
+  button.dataset.tooltip = tooltip;
   announce(message);
-  setTimeout(() => setIcon(button, initial), 2000);
+  setTimeout(() => {
+    setIcon(button, initial);
+    if (initialTooltip) button.dataset.tooltip = initialTooltip;
+  }, 2000);
 }
 
 function toolbar(figure: HTMLElement, ...buttons: HTMLButtonElement[]): void {
@@ -65,12 +77,12 @@ document.querySelectorAll<HTMLElement>('figure.code').forEach((figure) => {
   if (!code || !navigator.clipboard) return;
   toolbar(
     figure,
-    toolButton('copy', 'Copier le code', async (button) => {
+    toolButton('copy', 'Copier le code', 'Copier le code', async (button) => {
       try {
         await navigator.clipboard.writeText(code.textContent ?? '');
-        feedback(button, 'done', 'Code copié dans le presse-papiers');
+        feedback(button, 'done', 'Copié !', 'Code copié dans le presse-papiers');
       } catch {
-        feedback(button, 'error', 'Impossible de copier le code');
+        feedback(button, 'error', 'Échec de la copie', 'Impossible de copier le code');
       }
     }),
   );
@@ -169,7 +181,7 @@ async function copyDiagram(svg: SVGSVGElement, button: HTMLButtonElement): Promi
   try {
     // La promesse est passée telle quelle : Safari exige d'appeler write() pendant le clic.
     await navigator.clipboard.write([new ClipboardItem({ 'image/png': png })]);
-    feedback(button, 'done', 'Diagramme copié dans le presse-papiers (image)');
+    feedback(button, 'done', 'Image copiée !', 'Diagramme copié dans le presse-papiers (image)');
   } catch {
     // Copie d'image refusée ou non prise en charge : on télécharge le PNG à la place.
     try {
@@ -178,9 +190,9 @@ async function copyDiagram(svg: SVGSVGElement, button: HTMLButtonElement): Promi
       link.download = `${svg.id || 'diagramme'}.png`;
       link.click();
       setTimeout(() => URL.revokeObjectURL(link.href), 1000);
-      feedback(button, 'download', 'Copie impossible : le diagramme a été téléchargé en PNG');
+      feedback(button, 'download', 'PNG téléchargé', 'Copie impossible : le diagramme a été téléchargé en PNG');
     } catch {
-      feedback(button, 'error', 'Impossible de copier le diagramme');
+      feedback(button, 'error', 'Échec de la copie', 'Impossible de copier le diagramme');
     }
   }
 }
@@ -194,7 +206,7 @@ function openFullscreen(svg: SVGSVGElement, opener: HTMLButtonElement): void {
   close.type = 'button';
   close.className = 'figure-tools__button diagram-dialog__close';
   close.setAttribute('aria-label', 'Fermer le plein écran');
-  close.title = 'Fermer (Échap)';
+  close.dataset.tooltip = 'Fermer (Échap)';
   setIcon(close, 'close');
   const stage = document.createElement('div');
   stage.className = 'diagram diagram-dialog__stage'; // .diagram : les règles de style du diagramme s'appliquent
@@ -225,10 +237,10 @@ document.querySelectorAll<HTMLElement>('figure.diagram').forEach((figure) => {
   const svg = figure.querySelector<SVGSVGElement>(':scope > svg');
   if (!svg) return;
   const buttons = [
-    toolButton('expand', 'Afficher le diagramme en plein écran', (button) => openFullscreen(svg, button)),
+    toolButton('expand', 'Plein écran', 'Afficher le diagramme en plein écran', (button) => openFullscreen(svg, button)),
   ];
   if (navigator.clipboard && 'ClipboardItem' in window) {
-    buttons.unshift(toolButton('copy', 'Copier le diagramme (image)', (button) => copyDiagram(svg, button)));
+    buttons.unshift(toolButton('copy', 'Copier l’image', 'Copier le diagramme (image)', (button) => copyDiagram(svg, button)));
   }
   toolbar(figure, ...buttons);
 });
