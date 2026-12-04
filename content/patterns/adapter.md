@@ -81,7 +81,7 @@ class FlacAdapter implements LecteurAudio {
 }
 ```
 
-```java group="audio" title="FlacAdapter.java"
+```java group="audio" title="FlacAdapter.java" {11-20}
 interface LecteurAudio {
   void jouerMusique(String fichier);
 }
@@ -104,7 +104,7 @@ class FlacAdapter implements LecteurAudio {
 }
 ```
 
-```cs group="audio" title="FlacAdapter.cs"
+```cs group="audio" title="FlacAdapter.cs" {11-14}
 interface ILecteurAudio
 {
     void JouerMusique(string fichier);
@@ -121,7 +121,7 @@ class FlacAdapter(OutilFlac outil) : ILecteurAudio
 }
 ```
 
-```python group="audio" title="flac_adapter.py"
+```python group="audio" title="flac_adapter.py" {13-18}
 from typing import Protocol
 
 
