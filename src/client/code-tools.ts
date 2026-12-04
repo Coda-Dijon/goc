@@ -73,10 +73,16 @@ function toolbar(figure: HTMLElement, ...buttons: HTMLButtonElement[]): void {
 /* ------------------------------------------------------------------ Code */
 
 document.querySelectorAll<HTMLElement>('figure.code').forEach((figure) => {
-  const code = figure.querySelector('pre code');
-  if (!code || !navigator.clipboard) return;
+  const pre = figure.querySelector(':scope > pre');
+  const code = pre?.querySelector('code');
+  if (!pre || !code || !navigator.clipboard) return;
+  // Le bouton se place dans le bloc sombre (sous l'éventuel titre) : on enveloppe le <pre> pour l'y ancrer.
+  const body = document.createElement('div');
+  body.className = 'code__body';
+  pre.replaceWith(body);
+  body.append(pre);
   toolbar(
-    figure,
+    body,
     toolButton('copy', 'Copier le code', 'Copier le code', async (button) => {
       try {
         await navigator.clipboard.writeText(code.textContent ?? '');
