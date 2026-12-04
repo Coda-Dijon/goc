@@ -1,0 +1,24 @@
+content/patterns/proxy.md
+  s_a6c65e6b900a68::t_c74f251b0325cc 7,11-13,15-17,23-27,31-37,41-70,74-157,160-192,194-202,204-238,242-244,248-259
+  s_a6c65e6b900a68::t_07d42b158852e8 159,193,203
+  s_a6c65e6b900a68::t_1f3fb6be7b4f92 158
+content/authors.yaml
+  s_a6c65e6b900a68::t_97302941640e33 24-27,29-31
+  s_a6c65e6b900a68::t_f280479b6dffe8 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fd074bb96e62a62962212b31df731960e5fe8b9f",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
