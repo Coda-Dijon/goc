@@ -1,0 +1,34 @@
+src/render/context.ts
+  s_a6c65e6b900a68::t_8cd1b7017d6f19 9
+src/client/code-tools.ts
+  s_a6c65e6b900a68::t_8cd1b7017d6f19 173,210
+  s_a6c65e6b900a68::t_d4b4989c42d219 1-172,174-209,211-216
+src/build.ts
+  s_a6c65e6b900a68::t_8cd1b7017d6f19 79,87
+src/render/pages/pattern.ts
+  s_a6c65e6b900a68::t_8cd1b7017d6f19 119
+test/layout.test.ts
+  s_a6c65e6b900a68::t_b1d9361b8a4731 14
+test/build.test.ts
+  s_a6c65e6b900a68::t_630c0337c5b392 34-35
+src/styles/site.css
+  s_a6c65e6b900a68::t_4c9578720008c9 389
+  s_a6c65e6b900a68::t_f52c92fc24e6ed 388
+  s_a6c65e6b900a68::t_8cd1b7017d6f19 377-387,390-396,472,481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "68809d1752492037202a0acccad3a079a6e29d4d",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
