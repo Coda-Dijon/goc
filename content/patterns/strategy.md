@@ -28,7 +28,7 @@ Il fait parti de la famille des patterns comportementaux.
 
 ---
 
-## 1. Le problème
+## Le problème
 
 Imaginez une application de GPS (type Google Maps). Au début, elle ne calcule que des trajets en voiture. Tout va bien. Mais avec le succès, vous ajoutez les trajets à pied, puis en transports en commun, puis à vélo.
 
@@ -100,7 +100,7 @@ Le `NavigateurGPS` (contexte) dépend de l'interface `StrategieItineraire`, jama
 
 ---
 
-## 3. Pourquoi c'est génial (et quand l'éviter) ?
+## Pourquoi c'est génial (et quand l'éviter) ?
 
 
 | Les avantages | Les limites |
@@ -113,7 +113,7 @@ Le `NavigateurGPS` (contexte) dépend de l'interface `StrategieItineraire`, jama
 
 ---
 
-## 4. Faut-il encore l'utiliser aujourd'hui ? (Les alternatives)
+## Faut-il encore l'utiliser aujourd'hui ? (Les alternatives)
 
 Le pattern Stratégie a été conçu à une époque où les langages orientés objet manquaient de souplesse. Aujourd'hui, deux alternatives permettent souvent d'obtenir le même résultat avec moins de code :
 
@@ -137,7 +137,7 @@ Le pattern Stratégie a été conçu à une époque où les langages orientés o
 
 ---
 
-## 5. Combiner le pattern Stratégie avec d'autres patterns
+## Combiner le pattern Stratégie avec d'autres patterns
 
 Dans un projet réel, le pattern Stratégie fonctionne rarement seul. Il s'associe très bien avec d'autres patterns du GoF, à une exception près.
 
@@ -148,7 +148,7 @@ Dans un projet réel, le pattern Stratégie fonctionne rarement seul. Il s'assoc
 
 ---
 
-## 6. Le pattern Stratégie selon les langages
+## Le pattern Stratégie selon les langages
 
 La manière d'implémenter ce pattern dépend directement de l'approche du langage utilisé :
 
@@ -160,7 +160,7 @@ La manière d'implémenter ce pattern dépend directement de l'approche du langa
 
 ---
 
-## 7. Exemple concret de la vie réelle : le paiement en ligne
+## Exemple concret de la vie réelle : le paiement en ligne
 
 Sur un site e-commerce, le `Panier` doit encaisser le client, mais il se fiche de savoir comment l'argent arrive. Il délègue cette tâche à une `StrategiePaiement` (Carte Bancaire, PayPal ou Virement).
 
