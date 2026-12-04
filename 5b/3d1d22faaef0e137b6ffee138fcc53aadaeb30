@@ -1,0 +1,56 @@
+content/patterns/abstract-factory.md
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 11-13,19-21,23-26,28,31,33-34,36-37,39,41-43,46,48-50,52-634
+test/markdown.test.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 169-176
+.github/workflows/ci.yml
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 8
+src/styles/site.css
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 377-410,486,495
+test/build.test.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 34-35
+src/render/pages/pattern.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 119
+content/authors.yaml
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 34-76
+  s_a6c65e6b900a68::t_c79fc5eb1e67c2 77,84
+src/server.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 53-57
+src/render/context.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 9
+src/markdown/pipeline.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 46-47,108-118,386
+src/build.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 79,87,138
+content/patterns/chain-of-responsibility.md
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 11,13,19,21,23,25,27,29,31,33,35,37,39-43,45-51,53-388
+content/patterns/facade.md
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 7,11,13,15,21-23,27-33,37-58,62-159,163-165,169-177
+content/patterns/template-method.md
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 11-14,16-18,24-29,33-37,41-60,64-140,144-179,183-192
+test/layout.test.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 14
+src/client/code-tools.ts
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 1-252
+content/patterns/builder.md
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 2,8,12-14,17-18,22-24,28-34,38-63,67-93,97-393,397-403,407-445
+content/patterns/strategy.md
+  s_a6c65e6b900a68::t_a66aa3ccdd7f6c 12,23,25,27-45,49-74,76,82-87,89,91,93-96,99-161,163,165-179,182-185,188,190,192-197,200-204,207-210,213-217,220-226,228,230-232,234-245,249-251,253,256-257,259,262,264,266-280,283,287-290,292-295,298-300,302-303,305-309,311-319,322-324,326-327,329-340,342-353,355-678,680,682-685
+package-lock.json
+  s_a6c65e6b900a68::t_b9ae9eee49e27d 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5b3d1d22faaef0e137b6ffee138fcc53aadaeb30",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
