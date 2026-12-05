@@ -1,0 +1,43 @@
+README.md
+  s_a6c65e6b900a68::t_467805aee8481d 7,9
+src/config.ts
+  s_a6c65e6b900a68::t_467805aee8481d 43
+src/render/pages/gof.ts
+  s_a6c65e6b900a68::t_8e9d6e3b4aa79a 53,87,108
+content/site.yaml
+  s_a6c65e6b900a68::t_8cd95e064682d2 7
+content/patterns/interpreter.md
+  s_a6c65e6b900a68::t_d29962289498ce 1-44
+content/patterns/iterator.md
+  s_a6c65e6b900a68::t_5fccb93263fd07 3
+content/patterns/mediator.md
+  s_a6c65e6b900a68::t_aeafdf87a56025 3
+content/patterns/memento.md
+  s_a6c65e6b900a68::t_92ccafa80ff5ec 3
+content/patterns/observer.md
+  s_a6c65e6b900a68::t_cf7e75e871161f 3
+content/patterns/state.md
+  s_a6c65e6b900a68::t_19488ad54162d6 3
+content/patterns/strategy.md
+  s_a6c65e6b900a68::t_6d175b4092a7a0 3
+content/patterns/template-method.md
+  s_a6c65e6b900a68::t_d8c97918a206d3 3
+content/patterns/visitor.md
+  s_a6c65e6b900a68::t_07ef828b084ab7 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e8cf26d6d74966a30c4c926c602bbbf0d890c287",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
