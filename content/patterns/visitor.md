@@ -41,8 +41,8 @@ Ainsi, pour ajouter une nouvelle action (ex. `Dresseur`), on crée juste un nouv
 
 ```mermaid
 classDiagram
-    accTitle: Diagramme de classes du patron Visiteur sur le zoo
-    accDescr: Animal expose accepter(visitor) pour Lion, Elephant et Singe. Chaque animal appelle la méthode correspondante de ZooVisitor, implémenté par Nutritionniste, Veterinaire et Photographe.
+    accTitle: Diagramme de classes du pattern Visiteur sur le zoo
+    accDescr: Chaque animal appelle la méthode correspondante de ZooVisitor, implémenté par Nutritionniste, Veterinaire et Photographe.
 
     class Animal {
         <<interface>>
