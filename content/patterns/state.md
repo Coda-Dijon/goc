@@ -1,3 +1,22 @@
+---
+id: state
+number: 20
+symbol: St
+name: State
+name_fr: État
+aliases: [Objects for States]
+family: behavioral
+scope: [object]
+intent: "Permettre à un objet de modifier son comportement lorsque son état interne change ; l'objet semblera avoir changé de classe."
+authors: [ilay-selin]
+updated: 2026-12-06
+status: published
+related:
+  - { id: strategy }
+  - { id: flyweight }
+  - { id: singleton }
+source: https://refactoring.guru/fr/design-patterns/state
+---
   # State Pattern
 ## Qu’est-ce qu’un "State Pattern"?
 
