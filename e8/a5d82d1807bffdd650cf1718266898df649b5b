@@ -1,0 +1,54 @@
+src/client/konami.ts
+  s_a6c65e6b900a68::t_1f4d2c9e81bdd5 1-191,193-256
+  s_a6c65e6b900a68::t_b35776896d3050 192
+test/build.test.ts
+  s_a6c65e6b900a68::t_202a4724c30957 47-48,50-51,53
+test/layout.test.ts
+  s_a6c65e6b900a68::t_cc3a42573b44c0 14
+src/render/layout.ts
+  s_a6c65e6b900a68::t_40946526cce06a 93-94
+  s_a6c65e6b900a68::t_79fea55cb7bf3d 64-67,71-73
+src/styles/site.css
+  s_a6c65e6b900a68::t_8c64c1d6b5d670 485-505,510,513,522
+  s_a6c65e6b900a68::t_d2820a37c6130a 465-466
+src/render/context.ts
+  s_a6c65e6b900a68::t_79fea55cb7bf3d 26
+  s_a6c65e6b900a68::t_40946526cce06a 9-11
+src/build.ts
+  s_a6c65e6b900a68::t_79fea55cb7bf3d 24,179-194
+  s_a6c65e6b900a68::t_3e4afe34ef994d 82-83
+  s_a6c65e6b900a68::t_40946526cce06a 84,87,93
+test/contrast.test.ts
+  s_a6c65e6b900a68::t_3e4afe34ef994d 58-87
+src/render/pages/white-paper.ts
+  s_a6c65e6b900a68::t_7704686fa27540 136,147
+  s_a6c65e6b900a68::t_79fea55cb7bf3d 11-12,115-116,119-135,137-146,148-156,184,277,280,284-285
+scripts/social-preview.ts
+  s_a6c65e6b900a68::t_f353a93d7aabd1 116
+  s_a6c65e6b900a68::t_afd6cc06dbf50c 8-9,29-58,90-93,95-99,162,165,179
+src/pdf.ts
+  s_a6c65e6b900a68::t_79fea55cb7bf3d 10,20,41
+src/styles/gang.css
+  s_a6c65e6b900a68::t_af177fdf958144 2-22,26,28,30,32-34,36-37,39-48,50-82,84-93,107,109-110
+  s_a6c65e6b900a68::t_d2820a37c6130a 95-98
+  s_a6c65e6b900a68::t_8c64c1d6b5d670 116,119
+  s_a6c65e6b900a68::t_2a7ce06828499a 1,23-25,27,29,31,35,38,49,83,94,99-106,108,111-115,117-118,120
+test/build.test.ts.snapshot
+  s_a6c65e6b900a68::t_202a4724c30957 2-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e8a5d82d1807bffdd650cf1718266898df649b5b",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
