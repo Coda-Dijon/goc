@@ -77,3 +77,10 @@
   name: Hugo Chabod
   track: Bachelor Informatique Fullstack dev
   promo: "2026"
+
+- id: hong-zhong-le
+  name: Hong-Zhong Le
+  track: Bachelor Informatique Fullstack dev
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/hong-zhongle-ai" }
