@@ -83,7 +83,7 @@
 - id: hugo-chabod
   name: Hugo Chabod
   track: Bachelor Informatique Fullstack dev
-  promo: "2026"
+  promo: "2028"
 
 - id: hong-zhong-le
   name: Hong-Zhong Le
@@ -98,3 +98,10 @@
   promo: "2028"
   links:
     - { label: GitHub, url: "https://github.com/IlaySelinn" }
+
+- id: axel-gerard
+  name: Axel Gérard
+  track: Bachelor Informatique Fullstack dev
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/AxelGerard28" }

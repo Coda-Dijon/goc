@@ -8,9 +8,9 @@ aliases: [Wrapper]
 family: structural
 scope: [object]
 intent: "Ajouter des responsabilités à un objet en l'enveloppant, sans toucher à sa classe."
-authors: []
+authors: [axel-gerard]
 updated: 2026-11-30
-status: draft
+status: published
 related:
   - { id: strategy }
 source: https://refactoring.guru/fr/design-patterns/decorator
