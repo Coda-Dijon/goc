@@ -1,0 +1,17 @@
+content/patterns/decorator.md
+  h_0a88d9aba8622a 11,13
+content/authors.yaml
+  h_0a88d9aba8622a 86,101-103,107
+  h_0a88d9aba8622a 104-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b83a6111d85ba2017aad7bbf5c8e152aad9b7c9a",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
