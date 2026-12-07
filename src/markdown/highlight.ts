@@ -9,6 +9,7 @@ export const LANGUAGES = {
   java: { label: 'Java', aliases: ['java'] },
   csharp: { label: 'C#', aliases: ['cs', 'csharp', 'c#'] },
   python: { label: 'Python', aliases: ['py', 'python'] },
+  c: { label: 'C', aliases: ['c'] },
   php: { label: 'PHP', aliases: ['php'] },
   shellscript: { label: 'Shell', aliases: ['sh', 'bash', 'shell', 'shellscript'] },
   json: { label: 'JSON', aliases: ['json'] },

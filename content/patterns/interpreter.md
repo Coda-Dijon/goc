@@ -1,12 +1,12 @@
 ---
 id: interpreter
-number: 23
+number: 15
 symbol: In
 name: Interpreter
 name_fr: Interpréteur
 aliases: []
 family: behavioral
-scope: [object]
+scope: [class]
 intent: "Représenter une grammaire par des objets et interpréter les expressions de cette grammaire."
 authors: [baptiste-billard]
 updated: 2026-12-06
