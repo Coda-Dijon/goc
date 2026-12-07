@@ -9,7 +9,7 @@ family: behavioral
 scope: [object]
 intent: "Sauvegarder et restaurer l'état d'un objet sans briser son encapsulation."
 authors: [colomban-camelot]
-updated: 2026-12-03
+updated: 2026-12-03 
 status: published
 related:
   - { id: command }
