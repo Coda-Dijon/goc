@@ -14,6 +14,13 @@
   links:
     - { label: GitHub, url: "https://github.com/Lord-Einstein/" }
 
+- id: baptiste-billard
+  name: Baptiste Billard
+  track: Bachelor Développeur Fullstack
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/Bat004" }
+    
 - id: thomas-lombardot
   name: Thomas Lombardot
   track: Bachelor Informatique Fullstack dev
