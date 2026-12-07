@@ -1,0 +1,25 @@
+content/patterns/mediator.md
+  s_a6c65e6b900a68::t_846c490c11868d 19,23,25,29,33,215-216,221-222,227-230,234,238
+  s_a6c65e6b900a68::t_9c6b1c6cdcb6a1 12,84,212,214,218,220,223
+  s_a6c65e6b900a68::t_01076947fcb9e5 225
+content/patterns/memento.md
+  s_a6c65e6b900a68::t_9c6b1c6cdcb6a1 12,45,47,50,52,54
+content/authors.yaml
+  s_a6c65e6b900a68::t_9c6b1c6cdcb6a1 19,115,118,121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f20afd5efb3d278dead4af4d45e1b2827017258e",
+  "prompts": {},
+  "sessions": {
+    "s_a6c65e6b900a68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b58c192e-554e-4855-9fcf-2f5e3202b42b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
