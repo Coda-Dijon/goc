@@ -105,3 +105,10 @@
   promo: "2028"
   links:
     - { label: GitHub, url: "https://github.com/AxelGerard28" }
+
+- id: lucas-milliere
+  name: Lucas Milliere
+  track: Bachelor Informatique Fullstack dev
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/lucasrko" }
