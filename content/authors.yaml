@@ -16,7 +16,7 @@
 
 - id: baptiste-billard
   name: Baptiste Billard
-  track: Bachelor Développeur Fullstack
+  track: Bachelor Informatique Fullstack dev
   promo: "2028"
   links:
     - { label: GitHub, url: "https://github.com/Bat004" }
@@ -112,13 +112,11 @@
   promo: "2028"
   links:
     - { label: GitHub, url: "https://github.com/lucasrko" }
-    
+
 - id: colomban-camelot
   name: Colomban Camelot
-  track: Bachelor Développeur Fullstack
+  track: Bachelor Informatique Fullstack dev
   promo: "2028"
   links:
-    - { label: Refactoring Guru — Mémento, url: "https://refactoring.guru/fr/design-patterns/memento" }
-    - { label: Wikipédia, url: "https://fr.wikipedia.org/wiki/Mémento_(patron_de_conception" }
-    - { label: GeeksforGeeks — Memento Design Pattern, url: "https://www.geeksforgeeks.org/system-design/memento-design-pattern/" }
+    - { label: GitHub, url: "https://github.com/kamelotc" }
 

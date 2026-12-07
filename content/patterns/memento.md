@@ -9,17 +9,12 @@ family: behavioral
 scope: [object]
 intent: "Sauvegarder et restaurer l'état d'un objet sans briser son encapsulation."
 authors: [colomban-camelot]
-updated: 2026-12-03 
+updated: 2026-12-07
 status: published
 related:
   - { id: command }
 source: https://refactoring.guru/fr/design-patterns/memento
 ---
-
-<!-- Squelette à compléter : suivez content/patterns/_template.md, ajoutez-vous dans authors,
-     puis passez status à published. Cette fiche n'apparaît pas dans le build de production. -->
-
-# Le Memento Pattern
 
 Le **Memento Pattern** est un patron de conception comportemental.
 
@@ -47,14 +42,16 @@ Comme exemple parlant, on peut comparer le Mémento Pattern avec **Git** et ses 
 
 De base, pour sauvegarder un objet depuis l’extérieur, la solution naïve consiste à rendre ses attributs publics ou à exposer des *getters/setters*. Le problème, c’est que ça dévoile l’implémentation interne de l’objet, ce qui rend le système fragile et surcharge l’objet principal s’il doit gérer lui-même son historique.
 
-## Avantages et inconvénients
+## Avantages et limites
 
-**Les avantages :**
+:::avantages
 * Il respecte strictement **l’encapsulation** (un principe qui consiste à protéger et cacher les données internes d’un objet, comme dans un coffre-fort).
 * Il permet un code métier allégé, des sauvegardes fiables et une restauration rapide.
+:::
 
-**Les inconvénients :**
+:::limites
 * Il duplique l’état complet d’un objet à chaque fois, donc cela peut saturer la RAM, ce qui veut dire qu’il faut implémenter un système de nettoyage (par exemple, ne garder que les 50 dernières sauvegardes) pour éviter de prendre trop de mémoire.
+:::
 
 ## Quand l'utiliser (et quand l'éviter) ?
 
