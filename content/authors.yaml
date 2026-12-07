@@ -84,3 +84,10 @@
   promo: "2028"
   links:
     - { label: GitHub, url: "https://github.com/hong-zhongle-ai" }
+    
+- id: ilay-selin
+  name: Ilay Selin
+  track: Bachelor Informatique Fullstack dev
+  promo: "2028"
+  links:
+    - { label: GitHub, url: "https://github.com/IlaySelinn" }
