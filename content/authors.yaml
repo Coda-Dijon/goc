@@ -120,3 +120,11 @@
   links:
     - { label: GitHub, url: "https://github.com/kamelotc" }
 
+
+- id: verena-fournier-manoiline
+  name: Véréna Fournier--Manoiline
+  track: Bachelor Informatique Fullstack dev
+  promo: "2028"
+  photo: verena-fournier-manoiline.jpg
+  links:
+    - { label: LinkedIn, url: "https://www.linkedin.com/in/v%C3%A9r%C3%A9na-fournier-manoiline-0b5225390/" }
